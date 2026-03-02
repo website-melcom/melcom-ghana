@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Melcom Ghana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="melcom logo.png" alt="Melcom Ghana Logo">
+                <h1>Our Products</h1>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about us.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Our Products</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Products</th>
+                            <th>Price (GHS)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Air Condition</td>
+                            <td>3,200</td>
+                        </tr>
+                        <tr>
+                            <td>LG Refrigerator</td>
+                            <td>4,500</td>
+                        </tr>
+                        <tr>
+                            <td>Cerelac</td>
+                            <td>50</td>
+                        </tr>
+                        <tr>
+                            <td>Bed</td>
+                            <td>33,900</td>
+                        </tr>
+                        <tr>
+                            <td>Microwave</td>
+                            <td>3,700</td>
+                        </tr>
+                        <tr>
+                            <td>Cabinet</td>
+                            <td>6,200</td>
+                        </tr>
+                        <tr>
+                            <td>Short bread</td>
+                            <td>90</td>
+                        </tr>
+                        <tr>
+                            <td>Arctic Oat Liqueur</td>
+                            <td>4,200</td>
+                        </tr>
+                        <tr>
+                            <td>Samsung Washing Machine</td>
+                            <td>34,800</td>
+                        </tr>
+                        <tr>
+                            <td>Black Soap</td>
+                            <td>300</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <a href="Melcom Brochure.pdf" download="Melcom Brochure.pdf" class="btn btn-primary">Download Melcom Ghana Limited Brochure</a>
+
+
+        <section>
+            <h2>Place Your Order</h2>
+            <div class="form-container">
+                <form action="#" method="post">
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+                    <label for="product">Select Product:</label>
+                    <select id="product" name="product" required>
+                        <option value="">-- Select a Product --</option>
+                        <option value="air-condition">Air Condition - GHS 3,200</option>
+                        <option value="lg-refrigerator">LG Refrigerator - GHS 4,500</option>
+                        <option value="cerelac">Cerelac - GHS 50</option>
+                        <option value="bed">Bed - GHS 33,900</option>
+                        <option value="microwave">Microwave - GHS 3,700</option>
+                        <option value="cabinet">Cabinet - GHS 6,200</option>
+                        <option value="short-bread">Short bread - GHS 90</option>
+                        <option value="arctic-oat-liqueur">Arctic Oat Liqueur - GHS 4,200</option>
+                        <option value="samsung-washing-machine">Samsung Washing Machine - GHS 34,800</option>
+                        <option value="black-soap">Black Soap - GHS 300</option>
+                    </select>
+
+                    <label for="quantity">Quantity:</label>
+                    <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+
+                    <label for="address">Delivery Address:</label>
+                    <textarea id="address" name="address" rows="4" placeholder="Enter your delivery address" required></textarea>
+
+                    <div style="display: flex; gap: 1rem; justify-content: center;">
+                        <button type="submit" class="btn btn-primary">Submit Order</button>
+                        <button type="reset" class="btn btn-secondary">Clear</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MELCOM GHANA | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
